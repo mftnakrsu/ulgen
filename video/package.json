@@ -9,7 +9,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@remotion/cli": "4.0.536",
+    "@remotion/cli": "4.0.549",
     "@remotion/fonts": "4.0.536",
     "@remotion/media": "4.0.536",
     "@remotion/transitions": "4.0.536",
