@@ -9,19 +9,19 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@remotion/cli": "4.0.536",
-    "@remotion/fonts": "4.0.536",
-    "@remotion/media": "4.0.536",
-    "@remotion/transitions": "4.0.536",
+    "@remotion/cli": "4.0.551",
+    "@remotion/fonts": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "@remotion/transitions": "4.0.551",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "remotion": "4.0.536"
+    "remotion": "4.0.551"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "4.0.536",
+    "@remotion/eslint-config-flat": "4.0.551",
     "@types/react": "19.2.7",
     "@types/web": "0.0.166",
-    "eslint": "10.12.0",
+    "eslint": "10.16.0",
     "prettier": "3.8.1",
     "typescript": "5.9.3"
   },
